@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" role="img" aria-label="Super Pancake: Lightweight UI automation framework with its own web interface">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e293b"/><stop offset="1" stop-color="#475569"/></linearGradient></defs>
+<rect width="400" height="190" rx="16" fill="url(#g)"/>
+<text x="26" y="38" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="600" fill="#7dd3fc">CHROME DEVTOOLS PROTOCOL</text>
+<text x="26" y="72" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" font-weight="800" fill="#fff">Super Pancake</text><text x="26" y="104" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#fff">Lightweight UI automation framework</text><text x="26" y="127" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#fff">with its own web interface</text>
+<text x="26" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#fff">npm i super-pancake-automation</text></svg>

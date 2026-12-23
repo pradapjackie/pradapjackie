@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" role="img" aria-label="Geolocation Locale Faker: Fake geolocation, timezone and browser language in your tests">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c4a6e"/><stop offset="1" stop-color="#0369a1"/></linearGradient></defs>
+<rect width="400" height="190" rx="16" fill="url(#g)"/>
+<text x="26" y="38" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="600" fill="#7dd3fc">CYPRESS PLUGIN</text>
+<text x="26" y="72" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" font-weight="800" fill="#fff">Geolocation Locale Faker</text><text x="26" y="104" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#fff">Fake geolocation, timezone and</text><text x="26" y="127" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#fff">browser language in your tests</text>
+<text x="26" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#fff">npm i cypress-geolocation-locale-faker</text></svg>
