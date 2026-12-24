@@ -1,14 +1,17 @@
 <p align="center">
-<img alt="Pradap Pandiyan, Platform Automation Lead QA" src="assets/banner.svg" width="100%">
+<img alt="Pradap Pandiyan, Platform Automation Lead &amp; Software Developer" src="assets/banner.svg" width="100%">
 </p>
 
 <p align="center">
+<a href="https://www.pradappandiyan.com/"><img alt="Website" src="https://img.shields.io/badge/Website-1E3A5F?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a>
 <a href="https://www.linkedin.com/in/pradap-pandiyan/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1E3A5F?style=for-the-badge"></a>
+<a href="https://www.npmjs.com/~pradapjackie"><img alt="npm" src="https://img.shields.io/badge/npm-1E3A5F?style=for-the-badge&amp;logo=npm&amp;logoColor=white"></a>
+<a href="https://hub.docker.com/u/pradapjackie"><img alt="Docker Hub" src="https://img.shields.io/badge/Docker%20Hub-1E3A5F?style=for-the-badge&amp;logo=docker&amp;logoColor=white"></a>
 <a href="https://pradappandiyan.medium.com/"><img alt="Medium" src="https://img.shields.io/badge/Medium-1E3A5F?style=for-the-badge&amp;logo=medium&amp;logoColor=white"></a>
-<a href="mailto:pradapjackie@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1E3A5F?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+<a href="https://apps.apple.com/us/developer/pradap-pandiyan/id1833284936"><img alt="App Store" src="https://img.shields.io/badge/App%20Store-1E3A5F?style=for-the-badge&amp;logo=appstore&amp;logoColor=white"></a>
+<a href="https://play.google.com/store/apps/developer?id=Pradap+Pandian"><img alt="Google Play" src="https://img.shields.io/badge/Google%20Play-1E3A5F?style=for-the-badge&amp;logo=googleplay&amp;logoColor=white"></a>
 <a href="https://gitlab.com/pradapjackie"><img alt="GitLab" src="https://img.shields.io/badge/GitLab-1E3A5F?style=for-the-badge&amp;logo=gitlab&amp;logoColor=white"></a>
-<a href="https://www.youtube.com/@tamilbiker"><img alt="Tamil Biker" src="https://img.shields.io/badge/Tamil%20Biker-1E3A5F?style=for-the-badge&amp;logo=youtube&amp;logoColor=white"></a>
-<a href="https://www.youtube.com/@TamilCarDudes"><img alt="Tamil Car Dudes" src="https://img.shields.io/badge/Tamil%20Car%20Dudes-1E3A5F?style=for-the-badge&amp;logo=youtube&amp;logoColor=white"></a>
+<a href="mailto:pradapjackie@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1E3A5F?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
 </p>
 
 ## Featured projects
@@ -26,6 +29,46 @@
 <a href="https://www.npmjs.com/package/super-pancake-automation"><img alt="super-pancake-automation version on npm" src="https://img.shields.io/npm/v/super-pancake-automation?style=flat-square&amp;label=Super%20Pancake&amp;color=1e293b"></a>
 <a href="https://www.npmjs.com/package/cypress-geolocation-locale-faker"><img alt="cypress-geolocation-locale-faker version on npm" src="https://img.shields.io/npm/v/cypress-geolocation-locale-faker?style=flat-square&amp;label=Geolocation%20Locale%20Faker&amp;color=0c4a6e"></a>
 </p>
+
+## Docker images
+
+| Image | Purpose | Pulls |
+|---|---|---|
+| [**allure-reports-generation**](https://hub.docker.com/r/pradapjackie/allure-reports-generation) | Generate Allure reports inside a container | ![allure-reports-generation pulls](https://img.shields.io/docker/pulls/pradapjackie/allure-reports-generation?style=flat-square&label=pulls&color=0369A1) |
+| [**allure-report-chart-generator**](https://hub.docker.com/r/pradapjackie/allure-report-chart-generator) | Allure report charts | ![allure-report-chart-generator pulls](https://img.shields.io/docker/pulls/pradapjackie/allure-report-chart-generator?style=flat-square&label=pulls&color=0369A1) |
+| [**lighthouse-ci-test**](https://hub.docker.com/r/pradapjackie/lighthouse-ci-test) | Lighthouse CI audits | ![lighthouse-ci-test pulls](https://img.shields.io/docker/pulls/pradapjackie/lighthouse-ci-test?style=flat-square&label=pulls&color=0369A1) |
+| [**webdriverio-firefox**](https://hub.docker.com/r/pradapjackie/webdriverio-firefox) | Firefox image for WebdriverIO | ![webdriverio-firefox pulls](https://img.shields.io/docker/pulls/pradapjackie/webdriverio-firefox?style=flat-square&label=pulls&color=0369A1) |
+| [**playwright-python-light**](https://hub.docker.com/r/pradapjackie/playwright-python-light) | Lightweight Playwright for Python | ![playwright-python-light pulls](https://img.shields.io/docker/pulls/pradapjackie/playwright-python-light?style=flat-square&label=pulls&color=0369A1) |
+| [**maestro**](https://hub.docker.com/r/pradapjackie/maestro) | Maestro mobile UI testing | ![maestro pulls](https://img.shields.io/docker/pulls/pradapjackie/maestro?style=flat-square&label=pulls&color=0369A1) |
+
+[All images on Docker Hub →](https://hub.docker.com/u/pradapjackie)
+
+## Published apps
+
+| App | What it does | Get it |
+|---|---|---|
+| **Budget Atlas** | Manual money tracker with no bank login | [App Store](https://apps.apple.com/us/app/budget-atlas/id6801154973) · [Google Play](https://play.google.com/store/apps/details?id=com.pradappandiyan.budgetplanner) |
+| **Replio GymFit** | Log workouts by muscle group | [App Store](https://apps.apple.com/us/app/replio-gymfit/id6802663164) · [Google Play](https://play.google.com/store/apps/details?id=com.pradappandiyan.gymworkout) |
+| **Plan Mesh** | Shared shopping lists and carts | [App Store](https://apps.apple.com/us/app/plan-mesh/id6796434239) · [Google Play](https://play.google.com/store/apps/details?id=com.pradappandiyan.shoptogether) |
+| **Auto Maintenance** | Vehicle service, fuel and expense tracker | [App Store](https://apps.apple.com/us/app/auto-maintenance-app/id6751143390) · [Google Play](https://play.google.com/store/apps/details?id=com.maintence.car.carmaintence) |
+| **Date and Time Calculator** | 50+ date and time tools | [App Store](https://apps.apple.com/us/app/date-and-time-calculator/id6751056998) · [Google Play](https://play.google.com/store/apps/details?id=com.maestro.date_and_time_calculator) |
+| **Mechanic Toolbox** | Offline automotive calculators | [App Store](https://apps.apple.com/us/app/mechanic-toolbox/id6805532200) |
+| **Text Clipboard Manager** | Clipboard history for Mac | [Mac App Store](https://apps.apple.com/us/app/text-clipboard-manager/id6751362717) |
+| **Kinora** | Reminders and notes for staying in touch | [Google Play](https://play.google.com/store/apps/details?id=com.pradappandiyan.kinora) |
+| **Indru** | On this day in India, Tamil Nadu and the world | [Google Play](https://play.google.com/store/apps/details?id=com.pradappandiyan.whatstoday) |
+
+## Experience
+
+| Role | Company | Period |
+|---|---|---|
+| **Platform Automation Lead** | Exinity, UAE | Jan 2025 – Present |
+| **Automation Test Engineer** | M2, Dubai | Jan 2023 – Jan 2025 |
+| **Senior QA Automation Test Engineer** | Netcoins Inc., Canada | Sept 2022 – Dec 2022 |
+| **QA Automation Test Engineer** | Rain Technology Services, Dubai | Dec 2021 – Sept 2022 |
+
+**Certifications:** ISTQB Certified Tester · Professional Scrum Master I (PSM I)
+
+[Full career history →](https://www.pradappandiyan.com/experience)
 
 ## My toolbox
 
@@ -56,11 +99,15 @@
 <img alt="Python" src="https://img.shields.io/badge/Python-1E293B?style=for-the-badge&amp;logo=python&amp;logoColor=7DD3FC">
 <img alt="Java" src="https://img.shields.io/badge/Java-1E293B?style=for-the-badge&amp;logo=openjdk&amp;logoColor=7DD3FC">
 <img alt="Dart" src="https://img.shields.io/badge/Dart-1E293B?style=for-the-badge&amp;logo=dart&amp;logoColor=7DD3FC">
+<img alt="Swift" src="https://img.shields.io/badge/Swift-1E293B?style=for-the-badge&amp;logo=swift&amp;logoColor=7DD3FC">
+<img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-1E293B?style=for-the-badge&amp;logo=kotlin&amp;logoColor=7DD3FC">
 </td></tr>
-<tr><td><b>CI</b></td><td>
+<tr><td><b>CI and cloud</b></td><td>
 <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-1E293B?style=for-the-badge&amp;logo=githubactions&amp;logoColor=7DD3FC">
 <img alt="CircleCI" src="https://img.shields.io/badge/CircleCI-1E293B?style=for-the-badge&amp;logo=circleci&amp;logoColor=7DD3FC">
+<img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-1E293B?style=for-the-badge&amp;logo=jenkins&amp;logoColor=7DD3FC">
 <img alt="Docker" src="https://img.shields.io/badge/Docker-1E293B?style=for-the-badge&amp;logo=docker&amp;logoColor=7DD3FC">
+<img alt="AWS" src="https://img.shields.io/badge/AWS-1E293B?style=for-the-badge">
 </td></tr>
 </table>
 
